@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Peak Fit - Contact</title>
+  
+  <!-- Main site stylesheet -->
+  <link rel="stylesheet" href="../Css/style.css">
+</head>
+<body>
+
+  <div class="site-container">
+    <!-- Header & Navigation -->
+    <header class="navbar">
+      <a href="Home.html" class="logo">
+        <span class="logo-icon">💪</span>
+        <span class="logo-text"><span class="brand-p">P</span>eak Fit</span>
+      </a>
+
+      <nav class="nav-wrapper">
+        <ul class="nav-links">
+          <li><a href="Home.html">Home</a></li>
+          <li><a href="About.html">About</a></li>
+          <li><a href="Gallery.html">Gallery</a></li>
+          <li><a href="Contact.html" class="active">Contact</a></li>
+          <li><button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">🌙 Dark</button></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="contact-page">
+      <div class="hero-picture-banner"></div>
+
+      <!-- Contact Form Section -->
+      <div class="contact-form-wrapper">
+        <h1>Gym contact form</h1>
+        <p class="subtitle">Get in touch with us for any inquires you have.</p>
+
+        <!-- FormSubmit endpoint -->
+        <form class="gym-form" action="https://formsubmit.co/jaidennatase432mail.com" method="POST">
+          
+          <!-- Name Inputs -->
+          <div class="form-group">
+            <label>Name</label>
+            <div class="name-row">
+              <div class="input-field">
+                <input type="text" name="First Name" id="first-name" placeholder="First Name" required>
+                <span class="sub-label">First Name</span>
+              </div>
+              <div class="input-field">
+                <input type="text" name="Last Name" id="last-name" placeholder="Last Name" required>
+                <span class="sub-label">Last Name</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Email Input -->
+          <div class="form-group">
+            <label for="email">Email</label>
+            <div class="input-field">
+              <input type="email" name="Email" id="email" placeholder="Email Address" required>
+              <span class="sub-label">Email Address</span>
+            </div>
+          </div>
+
+          <!-- Message Description -->
+          <div class="form-group">
+            <label for="description">Description</label>
+            <textarea name="Description" id="description" rows="4" required></textarea>
+          </div>
+
+          <button type="submit" class="submit-btn">Submit</button>
+        </form>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>Copyright &copy; 2026 Peak Fit. All rights reserved</p>
+    </footer>
+  </div>
+
+  <!-- Dark mode toggle script -->
+  <script>
+    const themeToggleBtn = document.getElementById('theme-toggle');
+
+    // Load saved theme from localStorage
+    const savedTheme = localStorage.getItem('theme');
+    if (savedTheme === 'dark') {
+      document.body.classList.add('dark-theme');
+      if (themeToggleBtn) themeToggleBtn.textContent = '☀️ Light';
+    } else {
+      document.body.classList.remove('dark-theme');
+      if (themeToggleBtn) themeToggleBtn.textContent = '🌙 Dark';
+    }
+
+    // Toggle theme on button click
+    if (themeToggleBtn) {
+      themeToggleBtn.addEventListener('click', () => {
+        document.body.classList.toggle('dark-theme');
+        if (document.body.classList.contains('dark-theme')) {
+          localStorage.setItem('theme', 'dark');
+          themeToggleBtn.textContent = '☀️ Light';
+        } else {
+          localStorage.setItem('theme', 'light');
+          themeToggleBtn.textContent = '🌙 Dark';
+        }
+      });
+    }
+  </script>
+
+</body>
+</html>

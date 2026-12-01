@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Peak Fit - Machines</title>
+  
+  <!-- Main site stylesheet -->
+  <link rel="stylesheet" href="../Css/style.css">
+</head>
+<body>
+
+  <div class="site-container">
+    <!-- Header & Navigation -->
+    <header class="navbar">
+      <a href="Home.html" class="logo">
+        <span class="logo-icon">💪</span>
+        <span class="logo-text"><span class="brand-p">P</span>eak Fit</span>
+      </a>
+
+      <nav class="nav-wrapper">
+        <ul class="nav-links">
+          <li><a href="Home.html">Home</a></li>
+          <li><a href="About.html">About</a></li>
+          <li><a href="Gallery.html" class="active">Gallery</a></li>
+          <li><a href="Contact.html">Contact</a></li>
+          <li><button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">🌙 Dark</button></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Page Title -->
+    <div class="curved-title-container">
+      <h2 id="curved-title">Our Machines</h2>
+    </div>
+
+    <!-- Main Content Area -->
+    <main class="machines-page">
+      <!-- Machines Grid Section -->
+      <div class="machines-grid">
+
+        <!-- Power Rack Card -->
+        <div class="machine-card">
+          <div class="machine-img-wrapper">
+            <img src="../images/Machine Images/M1.jpg" alt="Multi-Gym Station">
+          </div>
+          <div class="machine-details">
+            <h3>Power Rack</h3>
+            <p>A durable power rack with integrated plate storage and safety arms, designed for heavy compound lifts like squats and overhead presses</p>
+          </div>
+        </div>
+
+        <!-- Leg Press Card -->
+        <div class="machine-card">
+          <div class="machine-img-wrapper">
+            <img src="../images/Machine Images/M2.jpg" alt="Cable Crossover">
+          </div>
+          <div class="machine-details">
+            <h3>Leg Press</h3>
+            <p>A plate-loaded leg press machine with an angled sled designed for building quad, hamstring, and glute strength safely with back support</p>
+          </div>
+        </div>
+
+        <!-- Seated Chest Press Card -->
+        <div class="machine-card">
+          <div class="machine-img-wrapper">
+            <img src="../images/Machine Images/M3.jpg" alt="45° Leg Press">
+          </div>
+          <div class="machine-details">
+            <h3>Seated Chest Press Machine</h3>
+            <p>A selectorized chest press machine featuring converging lever arms to target pectoral, shoulder, and triceps muscle development</p>
+          </div>
+        </div>
+
+        <!-- Lat Pulldown Card -->
+        <div class="machine-card">
+          <div class="machine-img-wrapper">
+            <img src="../images/Machine Images/M4.jpg" alt="Smith Machine">
+          </div>
+          <div class="machine-details">
+            <h3>Lat Pulldown Machine</h3>
+            <p>A cable-driven machine with adjustable thigh pads designed to isolate and strengthen the latissimus dorsi and upper back muscles</p>
+          </div>
+        </div>
+
+        <!-- Leg Extension Card -->
+        <div class="machine-card">
+          <div class="machine-img-wrapper">
+            <img src="../images/Machine Images/M5.jpg" alt="Seated Chest Press">
+          </div>
+          <div class="machine-details">
+            <h3>Leg Extension Machine</h3>
+            <p>A pin-selected leg machine with a padded shin roller designed specifically to isolate and build the quadriceps muscles</p>
+          </div>
+        </div>
+
+        <!-- Cable Row Card -->
+        <div class="machine-card">
+          <div class="machine-img-wrapper">
+            <img src="../images/Machine Images/M6.jpg" alt="Lat Pulldown">
+          </div>
+          <div class="machine-details">
+            <h3>Seated Cable Row Machine</h3>
+            <p>A cable-driven machine featuring footplates and a chest/thigh support roller, designed to target mid-back thickness, rhomboids, and lats</p>
+          </div>
+        </div>
+
+        <!-- Preacher Curl Card -->
+        <div class="machine-card">
+          <div class="machine-img-wrapper">
+            <img src="../images/Machine Images/M7.jpg" alt="Leg Extension & Curl">
+          </div>
+          <div class="machine-details">
+            <h3>Seated Preacher Curl Machine</h3>
+            <p>A selectorized arm station featuring an angled arm pad and rotating handles, designed to isolate and build the bicep muscles with stability</p>
+          </div>
+        </div>
+
+        <!-- Functional Trainer Card -->
+        <div class="machine-card">
+          <div class="machine-img-wrapper">
+            <img src="../images/Machine Images/M8.jpg" alt="Cardio Treadmill">
+          </div>
+          <div class="machine-details">
+            <h3>Functional Trainer</h3>
+            <p>A multi-functional cable machine featuring dual weight stacks, height-adjustable pulleys, multi-grip pull-up handles, and various attachments for full-body resistance training</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Navigation Link Back to Main Gallery -->
+      <div class="back-navigation">
+        <a href="Gallery.html" class="back-btn">&larr; Back to Gallery</a>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>Copyright &copy; 2026 Peak Fit. All rights reserved</p>
+    </footer>
+  </div>
+
+  <!-- Dark mode toggle script -->
+  <script>
+    const themeToggleBtn = document.getElementById('theme-toggle');
+
+    // Load saved theme from localStorage
+    const savedTheme = localStorage.getItem('theme');
+    if (savedTheme === 'dark') {
+      document.body.classList.add('dark-theme');
+      if (themeToggleBtn) themeToggleBtn.textContent = '☀️ Light';
+    } else {
+      document.body.classList.remove('dark-theme');
+      if (themeToggleBtn) themeToggleBtn.textContent = '🌙 Dark';
+    }
+
+    // Toggle theme on button click
+    if (themeToggleBtn) {
+      themeToggleBtn.addEventListener('click', () => {
+        document.body.classList.toggle('dark-theme');
+        if (document.body.classList.contains('dark-theme')) {
+          localStorage.setItem('theme', 'dark');
+          themeToggleBtn.textContent = '☀️ Light';
+        } else {
+          localStorage.setItem('theme', 'light');
+          themeToggleBtn.textContent = '🌙 Dark';
+        }
+      });
+    }
+  </script>
+
+</body>
+</html>

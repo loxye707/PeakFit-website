@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Peak Fit - Trainer Profile</title>
+
+  <!-- Main site stylesheet -->
+  <link rel="stylesheet" href="../Css/style.css">
+</head>
+<body>
+
+  <div class="site-container">
+    <!-- Header & Navigation -->
+    <header class="navbar">
+      <a href="Home.html" class="logo">
+        <span class="logo-icon">💪</span>
+        <span class="logo-text"><span class="brand-p">P</span>eak Fit</span>
+      </a>
+
+      <nav class="nav-wrapper">
+        <ul class="nav-links">
+          <li><a href="Home.html">Home</a></li>
+          <li><a href="About.html" class="active">About</a></li>
+          <li><a href="Gallery.html">Gallery</a></li>
+          <li><a href="Contact.html">Contact</a></li>
+          <li><button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">🌙 Dark</button></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="profile-page">
+      <!-- Dynamic Trainer Profile Card Container -->
+      <div class="profile-card">
+        <div class="profile-image-container">
+          <img id="trainer-img" src="" alt="Trainer Photo">
+        </div>
+        <div class="profile-details">
+          <h1 id="trainer-name">Trainer Name</h1>
+          <h2 id="trainer-role" class="profile-role">Trainer Title</h2>
+          <p id="trainer-desc">Short description will load here...</p>
+          <div class="profile-actions">
+            <a href="About.html" class="back-btn">← Back to Team</a>
+            <a href="Contact.html" class="book-btn">Book a Session</a>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>Copyright &copy; 2026 Peak Fit. All rights reserved</p>
+    </footer>
+  </div>
+
+  <script>
+    // Load saved theme from localStorage
+    const themeToggleBtn = document.getElementById('theme-toggle');
+    const savedTheme = localStorage.getItem('theme');
+    if (savedTheme === 'dark') {
+      document.body.classList.add('dark-theme');
+      if (themeToggleBtn) themeToggleBtn.textContent = '☀️ Light';
+    } else {
+      document.body.classList.remove('dark-theme');
+      if (themeToggleBtn) themeToggleBtn.textContent = '🌙 Dark';
+    }
+
+    // Toggle theme on button click
+    if (themeToggleBtn) {
+      themeToggleBtn.addEventListener('click', () => {
+        document.body.classList.toggle('dark-theme');
+        if (document.body.classList.contains('dark-theme')) {
+          localStorage.setItem('theme', 'dark');
+          themeToggleBtn.textContent = '☀️ Light';
+        } else {
+          localStorage.setItem('theme', 'light');
+          themeToggleBtn.textContent = '🌙 Dark';
+        }
+      });
+    }
+
+    // Trainer database lookup object
+    const trainers = {
+      "1": {
+        name: "Alex Rivera",
+        role: "Head Personal Trainer",
+        image: "../images/About Images/Fit1.jpg",
+        description: "Alex has over 8 years of elite coaching experience specializing in high-intensity functional training and biomechanics. He works closely with clients to build sustainable habits, master proper technique and hit ambitious strength milestones."
+      },
+      "2": {
+        name: "Marcus Vance",
+        role: "Strength & Conditioning Coach",
+        image: "../images/About Images/Fit2.jpg",
+        description: "Marcus focuses on athletic development, powerlifting and hypertrophy. With a background in competitive athletics, he creates tailored resistance programming designed to maximize physical performance while minimizing injury risk."
+      },
+      "3": {
+        name: "Elena Rostova",
+        role: "Nutrition & Wellness Specialist",
+        image: "../images/About Images/Fit3.jpg",
+        description: "Elena combines sports nutrition with holistic movement training. She helps clients fuel their bodies effectively, improve metabolic health and achieve long-term body composition goals through personalized nutrition strategies."
+      }
+    };
+
+    // Grab URL parameters to dynamically render requested trainer profile
+    const urlParams = new URLSearchParams(window.location.search);
+    const trainerId = urlParams.get('id') || "1";
+    const trainer = trainers[trainerId] || trainers["1"];
+
+    // Populate profile elements
+    document.getElementById('trainer-img').src = trainer.image;
+    document.getElementById('trainer-img').alt = trainer.name;
+    document.getElementById('trainer-name').textContent = trainer.name;
+    document.getElementById('trainer-role').textContent = trainer.role;
+    document.getElementById('trainer-desc').textContent = trainer.description;
+    document.title = `Peak Fit - ${trainer.name}`;
+  </script>
+
+</body>
+</html>

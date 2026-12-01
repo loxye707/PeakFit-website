@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Peak Fit - About Us</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Main site stylesheet -->
+  <link rel="stylesheet" href="../Css/style.css">
+</head>
+<body>
+
+  <div class="site-container">
+
+    <!-- Header & Navigation -->
+    <header class="navbar">
+      <a href="Home.html" class="logo">
+        <span class="logo-icon">💪</span>
+        <span class="logo-text"><span class="brand-p">P</span>eak Fit</span>
+      </a>
+
+      <div class="nav-wrapper">
+        <ul class="nav-links">
+          <li><a href="Home.html">Home</a></li>
+          <li><a href="About.html" class="active">About</a></li>
+          <li><a href="Gallery.html">Gallery</a></li>
+          <li><a href="Contact.html">Contact</a></li>
+          <li><button id="theme-toggle" type="button" class="theme-btn" aria-label="Toggle Theme">🌙 Dark</button></li>
+        </ul>
+      </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="about-section">
+      <!-- Page Header -->
+      <div class="about-header">
+        <h1><span class="brand-p">P</span>eak Fit</h1>
+        <p>
+          We see the best in anyone. We're here to help you become stronger, healthier, and consistent.
+          Whether you're just starting out or reaching your next goal, we are here to support you.
+        </p>
+      </div>
+
+      <!-- Team Members Grid -->
+      <div class="team-grid">
+        <!-- Alex Rivera Card -->
+        <a href="trainer-profile.html?id=1" class="team-card-link">
+          <div class="team-card">
+            <img src="../images/About Images/Fit1.jpg" alt="Team Member 1">
+            <div class="member-info">
+              <span class="member-name">Alex Rivera</span>
+              <span class="member-role">Head Personal Trainer</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Marcus Vance Card -->
+        <a href="trainer-profile.html?id=2" class="team-card-link">
+          <div class="team-card">
+            <img src="../images/About Images/Fit2.jpg" alt="Team Member 2">
+            <div class="member-info">
+              <span class="member-name">Marcus Vance</span>
+              <span class="member-role">Strength & Conditioning Coach</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Elena Rostova Card -->
+        <a href="trainer-profile.html?id=3" class="team-card-link">
+          <div class="team-card">
+            <img src="../images/About Images/Fit3.jpg" alt="Team Member 3">
+            <div class="member-info">
+              <span class="member-name">Elena Rostova</span>
+              <span class="member-role">Nutrition & Wellness Specialist</span>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <!-- FAQ Accordion (Bootstrap) -->
+      <div class="accordion my-4 w-100" id="gymFAQAccordion" style="max-width: 800px;">
+        <h3 class="fw-bold mb-3" style="color: var(--text-main);">FAQ</h3>
+        
+        <!-- FAQ 1: Hours -->
+        <div class="accordion-item" style="background-color: var(--bg-inner); border: 3px solid var(--border-color); margin-bottom: 10px;">
+          <h2 class="accordion-header" id="headingOne">
+            <button class="accordion-button fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne" style="background-color: var(--bg-inner); color: var(--text-main);">
+              What are the standard operating hours?
+            </button>
+          </h2>
+          <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#gymFAQAccordion">
+            <div class="accordion-body" style="color: var(--text-main); opacity: 0.9;">
+              Peak Fit is open 24 hours a day, 7 days a week for all active members via keycard access. Staffed hours are Monday to Saturday from 6:00 AM to 9:00 PM.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 2: Bookings -->
+        <div class="accordion-item" style="background-color: var(--bg-inner); border: 3px solid var(--border-color); margin-bottom: 10px;">
+          <h2 class="accordion-header" id="headingTwo">
+            <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo" style="background-color: var(--bg-inner); color: var(--text-main);">
+              Do I need to book personal training sessions in advance?
+            </button>
+          </h2>
+          <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#gymFAQAccordion">
+            <div class="accordion-body" style="color: var(--text-main); opacity: 0.9;">
+              Yes! You can review our team on the About page, view their specialized trainer profiles, and book directly through our contact form or by talking to reception.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 3: Membership rules -->
+        <div class="accordion-item" style="background-color: var(--bg-inner); border: 3px solid var(--border-color);">
+          <h2 class="accordion-header" id="headingThree">
+            <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree" style="background-color: var(--bg-inner); color: var(--text-main);">
+              Can I freeze or cancel my membership if needed?
+            </button>
+          </h2>
+          <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#gymFAQAccordion">
+            <div class="accordion-body" style="color: var(--text-main); opacity: 0.9;">
+              Memberships can be frozen for up to 3 months per calendar year free of charge. Cancellation requires a standard 14-day written notice submitted via our contact page.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="Contact.html" class="learn-more-btn">Learn more</a>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>Copyright &copy; 2026 Peak Fit. All rights reserved</p>
+    </footer>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Dark mode toggle script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const themeToggleBtn = document.getElementById('theme-toggle');
+      const savedTheme = localStorage.getItem('theme');
+      
+      // Load saved theme from localStorage
+      if (savedTheme === 'dark') {
+        document.body.classList.add('dark-theme');
+        if (themeToggleBtn) themeToggleBtn.textContent = '☀️ Light';
+      } else {
+        document.body.classList.remove('dark-theme');
+        if (themeToggleBtn) themeToggleBtn.textContent = '🌙 Dark';
+      }
+
+      // Toggle theme on button click
+      if (themeToggleBtn) {
+        themeToggleBtn.addEventListener('click', () => {
+          document.body.classList.toggle('dark-theme');
+          if (document.body.classList.contains('dark-theme')) {
+            localStorage.setItem('theme', 'dark');
+            themeToggleBtn.textContent = '☀️ Light';
+          } else {
+            localStorage.setItem('theme', 'light');
+            themeToggleBtn.textContent = '🌙 Dark';
+          }
+        });
+      }
+    });
+  </script>
+
+</body>
+</html>
