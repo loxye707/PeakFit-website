@@ -196,7 +196,7 @@ body {
   overflow: hidden;
   background-image: 
     linear-gradient(var(--hero-overlay-bg), var(--hero-overlay-bg)), 
-    url('../images/Home Image/photo-1581009146145-b5ef050c2e1e.webp'); 
+    url('../Images/Home Image/photo-1581009146145-b5ef050c2e1e.webp'); 
   background-size: cover;
   background-position: center;
   background-color: #333333;
